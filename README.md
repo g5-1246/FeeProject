@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Built with React.js, JavaScript, Vite and MySQL
+  Built with React.js, JavaScript, and MySQL
 </p>
 
 ---
@@ -318,5 +318,4 @@ It demonstrates how modern web technologies and database concepts can work toget
 
 ---
 
-<p align="center">
-  <strong
+<p align="center">   <strong>FinCentral – Simplifying Banking, Empowering Digital Finance.</strong> </p>
