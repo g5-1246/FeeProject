@@ -296,9 +296,9 @@ FinCentral was developed collaboratively, with different team members responsibl
 | Team Member | Responsibilities |
 |---|---|
 | Harshita | Team Leader, Project Coordination and Integration |
-| Shruti | Accounts, Services, GST and Admin |
+| Mayank | Accounts, Services,GST, Cards and Admin |
 | Rudransh | Loans and Lifestyle |
-| Mayank | Cards and Profile |
+| Shruti | Settings and notifications |
 
 ---
 
