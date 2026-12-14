@@ -77,33 +77,39 @@ Explore the FinCentral application interface and its different banking modules.
 
 ### 3.1 Login and Registration
 
-![FinCentral Login Page](<img width="1917" height="677" alt="image" src="https://github.com/user-attachments/assets/4263147d-2085-447d-a0b1-0a715414bf20" />
-)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4263147d-2085-447d-a0b1-0a715414bf20" alt="FinCentral Login and Registration" width="900"/>
+</p>
 
 ### 3.2 Dashboard
 
-![FinCentral Dashboard](<img width="1897" height="867" alt="image" src="https://github.com/user-attachments/assets/7fddea20-020e-478d-9ffd-32a8411d2d44" />
-)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7fddea20-020e-478d-9ffd-32a8411d2d44" alt="FinCentral Dashboard" width="900"/>
+</p>
 
 ### 3.3 Cards Management
 
-![Cards Management](<img width="1917" height="862" alt="image" src="https://github.com/user-attachments/assets/2275167e-75c8-45f5-ac64-1248105193b2" />
-)
+<p align="center">
+  <img src= "https://github.com/user-attachments/assets/2275167e-75c8-45f5-ac64-1248105193b2"alt="Cards Management" width="900"/>
+</p>
 
 ### 3.4 Beneficiary Management
 
-![Beneficiary Management](<img width="1897" height="857" alt="image" src="https://github.com/user-attachments/assets/68864eed-b504-450d-b57a-eb9cb504cb7e" />
-)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/68864eed-b504-450d-b57a-eb9cb504cb7e" alt="Beneficiary Management" width="900"/>
+</p>
 
 ### 3.5 Transactions
 
-![Transaction Management](<img width="1897" height="866" alt="image" src="https://github.com/user-attachments/assets/6553cfb5-3604-49d3-948c-ab5bccef37f9" />
-)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6553cfb5-3604-49d3-948c-ab5bccef37f9" alt="Transaction Management" width="900"/>
+</p>
 
-### 3.9 Bill Payments
+### 3.6 Bill Payments
 
-![Bill Payments](<img width="1897" height="866" alt="image" src="https://github.com/user-attachments/assets/1896c43b-ffb4-400a-9bdd-a047cecbf5f0" />
-)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1896c43b-ffb4-400a-9bdd-a047cecbf5f0" alt="Bill Payments" width="900"/>
+</p>
 
 ## 4. Technology Stack
 
